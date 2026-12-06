@@ -64,4 +64,6 @@ Jika Anda lebih menyukai manajemen file per kelompok blok tanah (misal: *Blok Ba
 - Amati indikator **Estimasi Waktu Terbang** di panel kanan: pastikan durasi berkisar antara **16 – 20 menit** per blok agar pas dengan kapasitas 1 baterai dengan cadangan keselamatan 25%.
 - Jika jumlah titik waypoint melebihi 50, spanduk peringatan **Bagi Misi / WP > 50** kini muncul di **samping kanan kompas navigasi** (sudut kiri bawah layar) sehingga posisi kompas tetap terbaca jelas tanpa terhalang.
 - Saat membuka dialog **Laporan Misi / Pratinjau**, tampilan peta pratinjau kini sangat bersih: hanya menampilkan garis jalur terbang utama, titik Home (H), titik awal (A), dan titik akhir (B) tanpa taburan titik waypoint perantara yang membingungkan.
+- Jika Anda menggunakan fitur **Bagi Misi** lalu menekan **+ Misi Aktif** di menu **Bagi Misi & Armada (Fleet Sync)**, seluruh pecahan rute `(1)`, `(2)`, `(3)`, dst. otomatis disiapkan sebagai berkas terpisah yang siap dikirim ke beberapa remote rekan tanpa terpecah ulang saat dibuka.
+- Pada rincian sub-misi di panel kanan, perkiraan kebutuhan baterai menampilkan nilai aktual (termasuk peringatan merah bila melewati 100% sehingga Anda tahu bagian tersebut masih perlu dipecah lagi).
 - Injeksi masing-masing blok ke slot misi yang berbeda di remote kontrol.
