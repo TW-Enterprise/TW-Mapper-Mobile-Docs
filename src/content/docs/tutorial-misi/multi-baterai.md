@@ -58,7 +58,7 @@ Jika Anda lebih menyukai manajemen file per kelompok blok tanah (misal: *Blok Ba
 ![Dialog Pembagian Sub-Misi dan Batas Waypoint](/TW-Mapper-Mobile-Docs/images/manual/dialog_waypoint_split_timeshoot.png)
 
 > [!NOTE]
-> *Gambar 2.6: Dialog Waypoint Fallback. Jika jumlah waypoint melebihi batas remote, sistem secara cerdas menawarkan opsi beralih ke Mode Timeshoot atau membagi misi menjadi sub-blok.*
+> *Gambar 2.6: Dialog Waypoint Fallback. Jika jumlah waypoint melebihi 50 WP, sistem menawarkan 3 opsi: **Mode Timeshoot**, **Bagi Misi** (dengan pratinjau `−` / `+` di peta sebelum OK), atau **Bagi Blok** (khusus lisensi Pro untuk memotong poligon menjadi blok mandiri).*
 
 - Buat poligon untuk masing-masing blok secara terpisah. Penamaan blok otomatis menggunakan template standar yang teratur: `Blok 1`, `Blok 2`, `Blok 3`, dan seterusnya.
 - Amati indikator **Estimasi Waktu Terbang** di panel kanan: pastikan durasi berkisar antara **16 – 20 menit** per blok agar pas dengan kapasitas 1 baterai dengan cadangan keselamatan 25%.
@@ -67,3 +67,20 @@ Jika Anda lebih menyukai manajemen file per kelompok blok tanah (misal: *Blok Ba
 - Jika Anda menggunakan fitur **Bagi Misi** lalu menekan **+ Misi Aktif** di menu **Bagi Misi & Armada (Fleet Sync)**, seluruh pecahan rute `(1)`, `(2)`, `(3)`, dst. otomatis disiapkan sebagai berkas terpisah yang siap dikirim ke beberapa remote rekan tanpa terpecah ulang saat dibuka.
 - Pada rincian sub-misi di panel kanan, perkiraan kebutuhan baterai menampilkan nilai aktual (termasuk peringatan merah bila melewati 100% sehingga Anda tahu bagian tersebut masih perlu dipecah lagi).
 - Injeksi masing-masing blok ke slot misi yang berbeda di remote kontrol.
+
+---
+
+## 🛡️ Menangani Peringatan Area Terlalu Besar (> 300 Ha / > 2.000 WP)
+
+Jika lahan atau blok yang Anda gambar/impor melebihi batas aman **300 Ha** atau **2.000 Waypoint** dalam satu penerbangan, dialog **Peringatan: Area Terlalu Besar** akan muncul dengan dua pilihan langsung tanpa menghapus patok lahan Anda:
+
+1. **Bagi Misi** *(Tersedia untuk Hobby maks 5 bagian & Pro maks 8 bagian)*:
+   - Mempertahankan batas poligon lahan tetap utuh 1 blok.
+   - Menampilkan panel pratinjau langsung di peta dengan tombol **`−` / `+`** untuk mengatur jumlah bagian KMZ sebelum Anda menekan **OK**.
+2. **Bagi Blok** *(Khusus lisensi Pro / Multi-Area)*:
+   - Langsung menampilkan pratinjau pemotongan poligon di atas peta satelit menjadi beberapa **Blok Area** terpisah (`Blok A`, `Blok B`, dst.).
+   - Anda bisa menambah/mengurangi jumlah blok (**`−` / `+`**) serta memilih arah potong (**Vertikal** atau **Horizontal**) sebelum menekan **OK**.
+   - Setiap blok pecahan menjadi area mandiri dengan warna, titik takeoff, dan parameter penerbangan sendiri.
+
+> [!TIP]
+> Anda juga dapat menutup dialog dengan tombol **✕** di pojok kanan atas untuk mengatur ketinggian atau parameter lainnya terlebih dahulu — banner pengingat merah di sudut kiri bawah tetap tersedia dan dapat diketuk kapan saja untuk membuka pilihan **Bagi Misi** atau **Bagi Blok**.
