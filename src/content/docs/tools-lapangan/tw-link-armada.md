@@ -12,11 +12,11 @@ Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan
 ## Persiapan Awal (Cukup Sekali)
 
 1. Saat pertama membuka **Fitur → TW-Link**, isi **Nama Perangkat** Anda (misal: `RC2 Rwanda` atau `HP Tim 2`) agar rekan tim langsung mengenali unit Anda.
-2. Pastikan 3 ceklis di bar atas menyala hijau (`✓ Wi-Fi`, `✓ Bluetooth`, `✓ Lokasi`):
+2. Pastikan 3 tombol indikator di bar atas menyala hijau (`Wi-Fi`, `BT`, `Lokasi`):
    - **Wi-Fi (ON)**: tidak perlu tersambung internet.
-   - **Bluetooth (ON)**: perangkat sekitar otomatis muncul tanpa perlu menekan tombol Scan.
+   - **BT / Bluetooth (ON)**: perangkat sekitar otomatis muncul tanpa perlu menekan tombol Scan.
    - **Lokasi (ON)**: syarat sistem Android untuk deteksi perangkat sekitar.
-   - Jika salah satu masih mati (`✕`), ketuk pil merah tersebut untuk membuka pop-up aktivasi 1-ketuk.
+   - Jika salah satu masih merah, ketuk tombol tersebut untuk membuka pop-up aktivasi 1-ketuk.
 
 ---
 
@@ -32,11 +32,11 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 **Fitur penting di dalam Obrolan:**
 - **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
 - **Antrean Offline (`🕒`)**: saat rekan sedang Offline, pesan teks, pin peta, maupun kirim misi masuk ke antrean (`🕒 Menunggu`, bisa dibatalkan) lalu **otomatis terkirim (`✓✓`)** begitu terhubung kembali. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
-- **Balas Cepat & Status Jujur**: ketuk pil **`Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, atau **`🔋 Ganti Baterai`** untuk mengirim kabar 1-ketuk. Setelah Inject ke DJI Fly, status menjadi **`💉 Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
+- **Balas Cepat (`+`) & Status Jujur**: ketuk tombol **`+`** di samping kolom ketik untuk mengirim misi, pin peta, atau balasan status cepat (**`● Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, **`🔋 Ganti Baterai`**) tanpa memenuhi layar chat. Setelah Inject ke DJI Fly, status otomatis menjadi **`Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
 - **Manajemen Grup**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta siapa yang boleh menambah/mengeluarkan anggota. Anggota dapat memilih **`🚪 Keluar`**, sedangkan Ketua bisa **`🗑 Hapus Grup`**.
 - **Blokir & Buka Blokir**: orang asing yang mengganggu dapat diblokir (`🚫 Blokir`) dan dibuka kembali kapan saja lewat filter **`🚫 Diblokir`**.
 - **Notif Mengambang & Fokus Terbang (`🔔 Notif` / `🔕 Fokus`)**: saat membuka DJI Fly, pesan & misi baru muncul di kartu pojok + angka badge pada tombol **`TW`**. Aktifkan **`🔕 Fokus`** dari header atau kartu DJI Fly untuk membisukan chat biasa selama terbang — **Misi Masuk** dan **`🚨 SOS`** tetap menembus agar tidak ada info penting yang tertinggal.
-- **Sinyal Darurat (`🚨 SOS` / `🚨 SOS Semua`)**: mengetuk tombol SOS langsung mengirim sorotan merah & alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali.
+- **Sinyal Darurat (`SOS` Tahan-Isi)**: tekan dan **tahan tombol `SOS`** hingga bar merah terisi penuh (*loading bar* ~1,5 detik) agar tidak terpicu secara tidak sengaja. Saat aktif, layar masuk ke **Mode SOS Layar Penuh** yang terus menyiarkan alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali, lengkap dengan tombol besar **`HENTIKAN SOS`** bila keadaan sudah aman.
 
 ### 2. 📤 Kirim Misi (Khusus Pro / Enterprise)
 1. Centang 1 atau beberapa file `.kmz` (ketuk **`+ Misi Aktif`** untuk menambahkan misi peta saat ini, atau ikon **`🗑`** untuk menghapus file yang tidak diperlukan).
