@@ -1,84 +1,61 @@
 ---
-title: TW-Link Armada (Bagi Misi & Koordinasi Offline)
-description: Kirim misi drone, tukar file ke Laptop, pantau status terbang, lempar pin peta, Radar Pilot, dan notifikasi tim langsung di lapangan tanpa internet.
+title: TW-Link (Obrolan Offline, Grup & Upload Laptop)
+description: Komunikasi tim lapangan tanpa kuota internet, kelola grup armada, antrean pesan offline otomatis, kirim/terima misi KMZ, serta tukar file Laptop & Upload DEM tanpa sandi.
 ---
 
-Di tengah kebun sawit, hutan, atau area tambang yang tidak ada sinyal seluler, membagi blok misi ke beberapa remote **DJI RC 2 / HP** atau memindahkan file dari **Laptop** tidak lagi membutuhkan internet ataupun router.
+Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler, pilot tetap bisa berkoordinasi antar-remote **DJI RC 2 / Tablet / HP** serta memindahkan file misi atau DEM `.tif` dari **Laptop** tanpa perlu membuat Posko dan tanpa mengetik sandi.
 
-Dengan **TW-Link Armada**, seluruh fungsi terhubung dalam **1 bar navigasi cepat** (`Posko / Gabung`, `Kirim Misi`, `Tim & Lapangan`, `Berkas Masuk`, dan `Tukar File Laptop`) agar pilot bisa berpindah fungsi dengan 1 ketuk tanpa bolak-balik.
-
----
-
-## Persiapan Pertama Kali & Sebelum Mulai
-
-Saat pertama kali membuka **Fitur → TW-Link Armada**, Anda akan diminta mengisi **Nama Perangkat** (misalnya `RC2 Rwanda` atau `HP Tim 2`) agar rekan tim dan laptop langsung mengenali perangkat Anda. Setelah tersimpan, nama bisa diubah kapan saja lewat tombol nama di bagian atas.
-
-Perhatikan juga **Pop-up Pemeriksaan Syarat** yang otomatis muncul jika ada syarat perangkat yang belum aktif (atau ketuk tombol **`● Siap` / `! Cek Syarat`** di kanan atas):
-
-1. **Wi-Fi: WAJIB AKTIF (ON)** — nyalakan tombol Wi-Fi saja (**tidak perlu** tersambung ke internet).
-2. **Bluetooth: WAJIB AKTIF (ON)** — agar penemuan perangkat rekan sekitar berjalan cepat.
-3. **Lokasi / GPS: WAJIB AKTIF (ON)** — syarat sistem Android agar perangkat sekitar dapat ditemukan dan agar posisi tampil di **Radar Pilot** & **Sinyal Darurat**.
-4. **Hotspot Pribadi: MATIKAN (OFF)** — matikan Hotspot HP agar tidak bentrok dengan sambungan Posko.
-5. **Mode Pesawat mati** & setujui izin **Perangkat Terdekat** saat diminta.
+Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan tersimpan rapi lintas project.
 
 ---
 
-## Mengenal Istilah di TW-Link Armada
+## Persiapan Awal (Cukup Sekali)
 
-| Istilah | Artinya untuk Pilot di Lapangan | Keterangan |
+1. Saat pertama membuka **Fitur → TW-Link**, isi **Nama Perangkat** Anda (misal: `RC2 Rwanda` atau `HP Tim 2`) agar rekan tim langsung mengenali unit Anda.
+2. Pastikan 3 ceklis di bar atas menyala hijau (`✓ Wi-Fi`, `✓ Bluetooth`, `✓ Lokasi`):
+   - **Wi-Fi (ON)**: tidak perlu tersambung internet.
+   - **Bluetooth (ON)**: perangkat sekitar otomatis muncul tanpa perlu menekan tombol Scan.
+   - **Lokasi (ON)**: syarat sistem Android untuk deteksi perangkat sekitar.
+   - Jika salah satu masih mati (`✕`), ketuk pil merah tersebut untuk membuka pop-up aktivasi 1-ketuk.
+
+---
+
+## 3 Tab Utama TW-Link
+
+### 1. 💬 Obrolan (Khusus Pro / Enterprise)
+Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
+- **`GRUP SAYA`**: grup yang sudah Anda buat atau ikuti.
+- **`GRUP SEKITAR`**: grup aktif di sekitar yang bisa Anda minta gabung.
+- **`REKAN`**: kontak yang sudah Anda simpan (`✓ Rekan`) — tetap muncul meski sedang **Offline**.
+- **`ORANG`**: perangkat TW-Mapper baru yang terdeteksi otomatis di sekitar Anda.
+
+**Fitur penting di dalam Obrolan:**
+- **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
+- **Antrean Offline (`🕒`)**: saat rekan sedang Offline, pesan teks, pin peta, maupun kirim misi masuk ke antrean (`🕒 Menunggu`, bisa dibatalkan) lalu **otomatis terkirim (`✓✓`)** begitu terhubung kembali. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
+- **Balas Cepat & Status Jujur**: ketuk pil **`Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, atau **`🔋 Ganti Baterai`** untuk mengirim kabar 1-ketuk. Setelah Inject ke DJI Fly, status menjadi **`💉 Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
+- **Manajemen Grup**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta siapa yang boleh menambah/mengeluarkan anggota. Anggota dapat memilih **`🚪 Keluar`**, sedangkan Ketua bisa **`🗑 Hapus Grup`**.
+- **Blokir & Buka Blokir**: orang asing yang mengganggu dapat diblokir (`🚫 Blokir`) dan dibuka kembali kapan saja lewat filter **`🚫 Diblokir`**.
+- **Notif Mengambang & Fokus Terbang (`🔔 Notif` / `🔕 Fokus`)**: saat membuka DJI Fly, pesan & misi baru muncul di kartu pojok + angka badge pada tombol **`TW`**. Aktifkan **`🔕 Fokus`** dari header atau kartu DJI Fly untuk membisukan chat biasa selama terbang — **Misi Masuk** dan **`🚨 SOS`** tetap menembus agar tidak ada info penting yang tertinggal.
+- **Sinyal Darurat (`🚨 SOS` / `🚨 SOS Semua`)**: mengetuk tombol SOS langsung mengirim sorotan merah & alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali.
+
+### 2. 📤 Kirim Misi (Khusus Pro / Enterprise)
+1. Centang 1 atau beberapa file `.kmz` (ketuk **`+ Misi Aktif`** untuk menambahkan misi peta saat ini, atau ikon **`🗑`** untuk menghapus file yang tidak diperlukan).
+2. Pilih target **Grup** atau **Rekan/Orang** (baik **Online** maupun **Offline**).
+3. Ketuk **`📤 Kirim Misi`** — langsung terkirim jika Online, atau masuk antrean otomatis jika sedang Offline.
+
+### 3. 📥 Terima Misi (Tersedia di Paket Hobby & Pro)
+Seluruh misi `.kmz`, `.kml`, atau `.twm` yang diterima dari rekan maupun Laptop langsung tersimpan rapi. Ketuk **`Muat ke Peta`** untuk menampilkan rute di peta atau ikon **`🗑`** untuk menghapusnya.
+
+---
+
+## 💻 Sambung ke Laptop & 🏔️ Upload DEM
+
+Baik tombol **`💻 Laptop`** di header TW-Link maupun **`Upload QR`** di menu **Follow Terrain** mendukung dua mode koneksi tanpa mengetik sandi (dilindungi token acak `?k=...` pada QR):
+
+| Kondisi Lapangan | Mode yang Dipilih | Cara Penggunaan |
 |---|---|---|
-| **Nama Perangkat & ID Unit** | Nama pilihan Anda + nomor pengenal tetap (contoh: `TW-4821`) agar tidak tertukar saat mengirim misi. | Tersedia |
-| **Kirim Misi ke Rekan (Buka Posko)** | Jadikan HP/Remote Anda pusat sambungan untuk mengirim/menghapus misi & memantau tim. | Khusus Pro |
-| **Gabung ke Rekan (Masuk Posko)** | Cari Posko koordinator sekitar atau sambung 1-ketuk dari daftar **Armada Saya**. | Khusus Pro |
-| **Armada Saya** | Daftar remote rekan yang sudah dipasangkan **1 kali**. Hari berikutnya tinggal 1 ketuk untuk menyambung ulang. | Khusus Pro |
-| **Kunci Posko (QR)** | Kode QR + Nama Wi-Fi & **Sandi 8 angka sederhana** untuk menyambung cepat dari DJI RC 2 atau Laptop. | Tersedia |
-| **Tukar File Laptop** | Tukar file misi (`.kmz`, `.kml`, `.twm`) dengan browser Laptop langsung lewat Posko Laptop atau Wi-Fi lokal. | Tersedia |
-| **Tim & Lapangan** | Menu khusus untuk mengganti **Status Terbang**, mengirim **Tanda Lapangan** (pesan + pin peta), dan menahan **Sinyal Darurat (2 detik)**. | Khusus Pro |
-| **Notifikasi Mengambang** | Kartu notifikasi ringkas di sudut layar ketika ada pesan, misi masuk, atau sinyal darurat — tetap muncul walau pilot sedang di dalam **DJI Fly**. | Tersedia |
-| **Mode Terbang Bersih** | Pengingat otomatis saat menekan **Injeksi DJI Fly** agar Posko dimatikan sebelum drone *takeoff*. | Tersedia |
-
----
-
-## Alur Kerja & Navigasi 1-Ketuk
-
-```mermaid
-flowchart LR
-    A["Buka TW-Link (Isi Nama Perangkat 1x)"] --> B["Bar Navigasi 1-Ketuk"]
-    B --> C["Posko / Gabung"]
-    B --> D["Kirim Misi (Pilih / Hapus / Kirim)"]
-    B --> E["Tim & Lapangan (Status / Pesan / Darurat)"]
-    B --> F["Berkas Masuk (Buka ke Peta / Hapus)"]
-    B --> G["Tukar File Laptop (Browser 192.168.49.1:8080)"]
-```
-
-### A. Kirim Misi & Koordinasi Tim
-
-1. Saat membuka **TW-Link Armada**, pilih **Buka Posko** (Koordinator) atau **Gabung Posko** (Pilot Rekan). Jika sudah pernah dipasangkan, cukup ketuk **Sambungkan** di **Armada Saya**.
-2. Menu di bar navigasi atas menampilkan status ketersediaannya secara langsung (**Perlu Posko** sebelum tersambung, atau keterangan **Konflik** jika peran tidak dapat dijalankan bersamaan seperti menyalakan Posko Laptop saat sedang menjadi anggota di Posko Koordinator lain) sehingga Anda tinggal ketuk untuk berpindah dengan aman:
-   - **`Kirim Misi`:** centang file misi lalu ketuk **Kirim ke Remote Pilihan**, atau ketuk ikon tempat sampah di samping misi untuk menghapus file yang tidak diperlukan.
-   - **`Tim & Lapangan`:** ubah **Status Terbang**, kirim **Tanda Lapangan** (pesan + pin peta), lihat **Radar Pilot**, atau tahan tombol merah **2 detik** saat darurat.
-   - **`Berkas Masuk`:** langsung buka misi yang baru diterima ke kanvas peta atau hapus berkas lama.
-3. **Notifikasi Ringkas di Peta & DJI Fly:** Saat Anda berada di kanvas peta maupun membuka **DJI Fly**, pesan tim, misi baru, dan sinyal darurat muncul sebagai kartu notifikasi ringkas di sudut layar tanpa menutupi area peta atau kamera.
-4. **Sebelum Terbang:** saat Anda menekan tombol **Injeksi DJI Fly**, aplikasi mengingatkan untuk memutus Posko (**Mode Terbang Bersih**) agar sinyal remote drone maksimal.
-
-### B. Tukar File Laptop
-
-1. Ketuk tab **`Tukar File Laptop`** (dari menu awal maupun langsung dari bar navigasi).
-2. Tekan tombol hijau **Nyalakan Posko Laptop**.
-3. Di Laptop, sambungkan Wi-Fi ke **Nama Wi-Fi & Sandi 8 angka** yang tampil di kanan.
-4. Buka browser di Laptop dan ketik alamat **`http://192.168.49.1:8080`** untuk *upload* atau *download* file `.kmz`, `.kml`, dan `.twm`.
-5. Setelah mengirim dari laptop, langsung ketuk tab **`Berkas Masuk`** di atas untuk memuat misi ke peta.
-
----
-
-## Solusi Cepat Kendala Lapangan
-
-| Kendala | Solusi Praktis |
-|---|---|
-| **Gagal Buka Posko / Posko Laptop** | Perhatikan banner merah yang muncul (biasanya **Hotspot HP masih nyala**, **Wi-Fi mati**, atau **GPS/Lokasi mati**). Ketuk tombol perbaikan di sebelahnya. |
-| **Posko tidak muncul saat Gabung ke Rekan** | Pastikan **GPS/Lokasi ON** di kedua perangkat, atau ketuk **Pakai Kunci Posko** untuk memasukkan Nama Wi-Fi & Sandi 8 angka. |
-| **Laptop tidak bisa membuka `192.168.49.1:8080`** | Pastikan Wi-Fi Laptop sudah tersambung ke **Nama Wi-Fi Posko** yang tampil di layar HP/Remote dan matikan VPN sementara di Laptop. |
-| **Sinyal putus saat berjalan menjauh** | Jarak optimal adalah **1–30 meter**. Begitu mendekat kembali, fitur **Taut Otomatis** akan menyambung ulang. |
+| **Di basecamp / pakai Hotspot HP** | **`Wi-Fi / Hotspot Sama`** | Sambungkan Laptop dan Remote ke Wi-Fi / Hotspot HP yang sama, lalu buka alamat `?k=...` di browser Laptop atau scan QR. |
+| **Di tengah kebun tanpa router / kuota** | **`Wi-Fi Langsung Remote`** | Remote membuat Wi-Fi lokalnya sendiri tanpa router/internet. Hubungkan Laptop ke Wi-Fi lokal remote (atau scan QR), lalu buka `192.168.49.1` di browser Laptop. |
 
 > [!NOTE]
-> *Catatan Dokumentasi: Tangkapan layar asli remote DJI RC 2 untuk antarmuka terbaru TW-Link Armada akan diperbarui pada sesi uji lapangan berikutnya.*
+> *Catatan Dokumentasi: Gambar panduan antarmuka terbaru TW-Link & Upload DEM tanpa sandi sedang disiapkan untuk pembaruan berikutnya. Panduan lengkap juga dapat dibaca langsung di dalam aplikasi lewat tombol **`📖 SOP`**.*
