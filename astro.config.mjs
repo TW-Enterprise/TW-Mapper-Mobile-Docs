@@ -83,6 +83,7 @@ export default defineConfig({
         {
           label: 'Drone Tools & Kesiapan Lapangan',
           items: [
+            { label: 'TW-Link Armada (Bagi Misi Offline)', slug: 'tools-lapangan/tw-link-armada' },
             { label: 'Audit Foto (Anti Foto Bolong)', slug: 'tools-lapangan/audit-sdcard-autopatch' },
             { label: 'Unduh Peta Satelit Offline', slug: 'tools-lapangan/peta-offline' },
             { label: 'Penguat Sinyal Radio (Mode FCC)', slug: 'tools-lapangan/fcc-signal' },
