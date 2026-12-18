@@ -31,12 +31,29 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 **Fitur penting di dalam Obrolan:**
 - **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
-- **Antrean Offline (`🕒`)**: saat rekan sedang Offline, pesan teks, pin peta, maupun kirim misi masuk ke antrean (`🕒 Menunggu`, bisa dibatalkan) lalu **otomatis terkirim (`✓✓`)** begitu terhubung kembali. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
+- **Status Centang Merah vs Hijau & Antrean Offline**:
+  - **Centang Merah (`✓ Antre` / `✓ Gagal`)**: pesan **belum keluar / gagal terkirim** (misal rekan sedang Offline). Pesan tersimpan aman di antrean (bisa dibatalkan atau diketuk untuk kirim ulang) dan **otomatis dikirim** begitu rekan terhubung lewat Wi-Fi maupun Bluetooth. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
+  - **Centang 1 Hijau (`✓`)**: pesan sudah keluar dari HP/Remote Anda lewat jalur Wi-Fi atau Bluetooth, menunggu konfirmasi balik dari perangkat rekan.
+  - **Centang 2 Hijau (`✓✓`)**: pesan sudah benar-benar masuk ke perangkat rekan.
+  - **Centang 2 Biru (`✓✓`)**: pesan sudah dibuka dan dibaca oleh rekan.
 - **Balas Cepat (`+`) & Status Jujur**: ketuk tombol **`+`** di samping kolom ketik untuk mengirim misi, pin peta, atau balasan status cepat (**`● Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, **`🔋 Ganti Baterai`**) tanpa memenuhi layar chat. Setelah Inject ke DJI Fly, status otomatis menjadi **`Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
 - **Manajemen Grup**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta siapa yang boleh menambah/mengeluarkan anggota. Anggota dapat memilih **`🚪 Keluar`**, sedangkan Ketua bisa **`🗑 Hapus Grup`**.
 - **Blokir & Buka Blokir**: orang asing yang mengganggu dapat diblokir (`🚫 Blokir`) dan dibuka kembali kapan saja lewat filter **`🚫 Diblokir`**.
 - **Notif Mengambang & Fokus Terbang (`🔔 Notif` / `🔕 Fokus`)**: saat membuka DJI Fly, pesan & misi baru muncul di kartu pojok + angka badge pada tombol **`TW`**. Aktifkan **`🔕 Fokus`** dari header atau kartu DJI Fly untuk membisukan chat biasa selama terbang — **Misi Masuk** dan **`🚨 SOS`** tetap menembus agar tidak ada info penting yang tertinggal.
 - **Sinyal Darurat (`SOS` Tahan-Isi)**: tekan dan **tahan tombol `SOS`** hingga bar merah terisi penuh (*loading bar* ~1,5 detik) agar tidak terpicu secara tidak sengaja. Saat aktif, layar masuk ke **Mode SOS Layar Penuh** yang terus menyiarkan alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali, lengkap dengan tombol besar **`HENTIKAN SOS`** bila keadaan sudah aman.
+- **Estafet Jarak Jauh & Simpan-Teruskan (Mesh Bluetooth)**: jika rekan tim berada di luar jangkauan langsung Anda (misalnya terhalang blok sawit), perangkat pilot lain di tengah otomatis meneruskan **SOS**, **Pin Peta**, dan **Chat Grup** secara berantai (*multi-hop*). Perangkat yang baru datang ke lokasi juga otomatis menerima SOS dan pesan grup penting terbaru yang sempat tertinggal.
+- **Obrolan Grup Terenkripsi (`🔒`)**: setiap grup armada baru otomatis terlindungi enkripsi kunci grup sehingga koordinat blok dan obrolan tim tidak bisa dibaca perangkat luar yang belum disetujui masuk.
+
+---
+
+## 📡 Pengaturan Posko Lanjutan (Band Wi-Fi & Jembatan Antar-Posko)
+
+Saat membuka menu **Buat Posko** (komunikasi Wi-Fi langsung antar-remote tanpa router):
+- **Pemilih Band (`Auto` / `5 GHz` / `2.4 GHz`)**:
+  - Pilih **`5 GHz`** saat masih di darat / *briefing* untuk memindahkan file KMZ besar dengan cepat.
+  - Saat **Mode Terbang (`🔕 Fokus`)** aktif, aplikasi otomatis menjaga koneksi agar tetap aman di **`2.4 GHz`** atau jalur **Bluetooth** supaya tidak mengganggu sinyal video drone.
+- **Jalur Prioritas SOS & Chat**: saat mengirim file misi KMZ berukuran besar lewat Posko Wi-Fi, pesan **SOS**, lokasi pilot, dan chat tetap didahulukan agar tidak pernah macet.
+- **Jembatani Posko (`Jembatani`)**: jika ada dua Posko berbeda di lapangan, anggota yang menjangkau keduanya dapat menekan **`Jembatani`** (setelah disetujui Ketua Posko) agar informasi penting dan SOS tersambung antar kedua tim.
 
 ### 2. 📤 Kirim Misi (Khusus Pro / Enterprise)
 1. Centang 1 atau beberapa file `.kmz` (ketuk **`+ Misi Aktif`** untuk menambahkan misi peta saat ini, atau ikon **`🗑`** untuk menghapus file yang tidak diperlukan).
