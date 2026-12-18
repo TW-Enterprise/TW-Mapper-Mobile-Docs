@@ -1,9 +1,9 @@
 ---
 title: TW-Link (Obrolan & SOS Offline Bluetooth Mesh)
-description: Komunikasi tim lapangan tanpa kuota internet dan tanpa perlu Posko Wi-Fi melalui Bluetooth Mesh otomatis, lengkap dengan sinkronisasi status, undangan grup 1-ketuk, serta Posko Wi-Fi opsional untuk kirim misi besar.
+description: Komunikasi tim lapangan tanpa kuota internet dan tanpa perlu Posko Wi-Fi melalui Bluetooth Mesh otomatis, lengkap dengan SOS berlokasi GPS, Pin Peta klik-ke-peta, suara notifikasi, dan Wi-Fi Direct opsional untuk misi besar.
 ---
 
-Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler — **bahkan saat Wi-Fi dimatikan total** — pilot tetap bisa berkoordinasi antar-remote **DJI RC 2 / Tablet / HP** lewat **Bluetooth Mesh otomatis**. Untuk transfer file `.kmz` / DEM dari Laptop, gunakan menu terpisah **Fitur → Transfer Laptop**.
+Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler — **bahkan saat Wi-Fi dimatikan total** — pilot tetap bisa berkoordinasi antar-perangkat melalui **Bluetooth Mesh otomatis**. Untuk transfer file `.kmz` / DEM langsung lewat web browser dari perangkat lain, gunakan menu terpisah **Fitur → Web Transfer**.
 
 Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan tersinkron otomatis lintas perangkat saat kembali terhubung.
 
@@ -11,10 +11,11 @@ Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan
 
 ## Persiapan Awal (Cukup Sekali)
 
-1. Saat pertama membuka **Fitur → TW-Link**, isi **Nama Perangkat** Anda (misal: `RC2 Rwanda` atau `HP Tim 2`) agar rekan tim langsung mengenali unit Anda.
-2. Pastikan **`BT` (Bluetooth)** dan **`Lokasi`** menyala hijau agar deteksi dan pengiriman pesan berjalan 100% otomatis tanpa tombol Scan manual.
-3. **`Wi-Fi`** boleh **mati** untuk chat, status terbang, pin peta, dan SOS. Nyalakan hanya bila ingin memakai opsi **`Boost Wi-Fi` (Posko)** untuk memindahkan file KMZ berukuran besar.
-4. Izinkan notifikasi (**Mode Siaga TW-Link**) agar pesan dan SOS tetap masuk saat layar mati, di dalam **DJI Fly**, maupun di luar kedua aplikasi.
+1. Saat pertama membuka **Fitur → TW-Link**, isi **Nama Perangkat** Anda (misal: `Tim 1` atau `Unit Lapangan`) agar rekan tim langsung mengenali perangkat Anda.
+2. Pastikan **`BT` (Bluetooth)** dan **`Lokasi`** menyala hijau agar deteksi, pengiriman pesan, radar jarak, **Pin Peta**, serta koordinat **SOS** berjalan otomatis.
+3. **`Wi-Fi`** boleh **mati** untuk chat, status terbang, pin peta, dan SOS. Nyalakan Wi-Fi hanya bila ingin memakai tombol opsional **`Wi-Fi Direct`** di tab **Kirim Misi** untuk memindahkan file `.kmz` berukuran besar (`> 320 KB`) tanpa router/hotspot.
+4. Izinkan notifikasi (**Mode Siaga TW-Link**) agar pesan, misi masuk, dan sirine SOS tetap masuk dan bersuara saat layar mati, di dalam **DJI Fly**, maupun di luar kedua aplikasi.
+5. **Tips Slot Bluetooth**: Jika muncul peringatan bahwa slot Bluetooth penuh dipakai aplikasi BLE lain di latar belakang (misalnya aplikasi mesh sejenis yang masih berjalan), tutup aplikasi tersebut agar TW-Mapper mendapat jalur koneksi Bluetooth penuh.
 
 ---
 
@@ -29,30 +30,37 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 **Fitur penting di dalam Obrolan:**
 - **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
-- **Status Centang Merah vs Hijau & Antrean Offline**:
-  - **Centang Merah (`✓ Antre` / `✓ Gagal`)**: pesan **belum keluar / gagal terkirim** (misal rekan sedang Offline). Pesan tersimpan aman di antrean (bisa dibatalkan atau diketuk untuk kirim ulang) dan **otomatis dikirim** begitu rekan terhubung lewat Wi-Fi maupun Bluetooth. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
-  - **Centang 1 Hijau (`✓`)**: pesan sudah keluar dari HP/Remote Anda lewat jalur Wi-Fi atau Bluetooth, menunggu konfirmasi balik dari perangkat rekan.
+- **Status Centang Merah vs Hijau & Prioritas Antrean Otomatis**:
+  - **Centang Merah (`✓ Antre` / `✓ Gagal`)**: pesan **belum keluar / gagal terkirim** (misal rekan sedang Offline atau slot Bluetooth penuh). Begitu koneksi Bluetooth atau Wi-Fi pulih, seluruh pesan pending, gagal, maupun **1 centang hijau** yang belum mendapat tanda terima balik otomatis dikirim ulang terlebih dahulu dengan urutan prioritas ketat (**SOS → Pin Peta → Chat lama/FIFO → File Misi**) sebelum pesan baru menyela. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
+  - **Centang 1 Hijau (`✓`)**: pesan sudah keluar dari perangkat Anda lewat jalur Wi-Fi atau Bluetooth, menunggu konfirmasi balik dari perangkat rekan.
   - **Centang 2 Hijau (`✓✓`)**: pesan sudah benar-benar masuk ke perangkat rekan.
   - **Centang 2 Biru (`✓✓`)**: pesan sudah dibuka dan dibaca oleh rekan.
 - **Balas Cepat (`+`) & Status Jujur**: ketuk tombol **`+`** di samping kolom ketik untuk mengirim misi, pin peta, atau balasan status cepat (**`● Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, **`🔋 Ganti Baterai`**) tanpa memenuhi layar chat. Setelah Inject ke DJI Fly, status otomatis menjadi **`Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
-- **Manajemen Grup & Undangan 1-Ketuk / QR**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta mengirim undangan 1-ketuk langsung via Bluetooth (untuk **DJI RC 2** maupun HP) atau membagikan **QR & Kode Undangan** lewat ikon **`Undang`**. Rekan dapat menempel kode di tombol scan samping **`+ Grup`** untuk langsung bergabung.
+- **Manajemen Grup & Undang / Tambah Anggota 1-Ketuk Bluetooth**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta mengundang atau menambahkan rekan langsung via **Bluetooth Mesh** lewat ikon **`Undang / Tambah Anggota`** atau tombol **`+ Undang & Tambah Anggota`** tanpa perlu memindai QR atau kode manual.
+- **Klik Notifikasi Langsung Buka Chat**: menekan tombol **`Buka`** pada kartu notif pesan/pin di peta langsung membuka tab obrolan pada percakapan terkait (bukan sekadar chat paling atas).
 - **Indikator Kedekatan Sinyal Bluetooth**: menampilkan status kedekatan perangkat rekan (`Sangat Dekat`, `Dekat`, `Hangat`, `Jauh`) beserta bar sinyal langsung di daftar & header obrolan.
 - **Mode Hemat Baterai Otomatis**: ketika baterai turun di bawah **20%** (atau layar mati), pemindaian Bluetooth otomatis beralih ke mode hemat daya, kecuali saat darurat **SOS** aktif.
 - **Blokir & Buka Blokir**: orang asing yang mengganggu dapat diblokir (`🚫 Blokir`) dan dibuka kembali kapan saja lewat filter **`🚫 Diblokir`**.
 - **Bersihkan Isi Chat (`🗑` di kanan atas obrolan)**: mengetuk ikon sapu merah di kanan atas header chat menampilkan dua pilihan langsung — **`Perangkat Ini`** (bersih lokal saja) atau **`Untuk Semua`** (ikut membersihkan layar rekan/grup), **tanpa menghapus** kontak rekan maupun keanggotaan/enkripsi grup.
-- **Notifikasi Lengkap (Peta Utama, DJI Fly, & Luar Aplikasi)**:
+- **Pin Peta Kategori Cepat, Mode Bidik, Masa Tampil 24 Jam, & Hapus Pin (`+` → `Pin Peta`)**:
+  - Pilih cepat kategori titik (**Lokasi Saya**, **Titik Takeoff / LZ**, **Bahaya / Halangan**, **Patok / GCP**, atau **Posisi Drone / RTH**). Kategori **Lokasi Saya** otomatis menuliskan nama perangkat Anda (`Posisi <Nama Perangkat> Saat Ini`) agar rekan langsung tahu unit pengirimnya.
+  - Pilih sumber koordinat **GPS Saya** atau **`Bidik di Peta`** (membuka titik bidik silang di tengah peta — geser peta ke lokasi target lalu tekan tombol hijau **`Pasang Pin`**).
+  - **Otomatis Hilang 24 Jam (Kecuali SOS)**: pin peta reguler otomatis menghilang dari kanvas peta setelah **24 jam** agar peta tetap bersih. Titik darurat **SOS** tidak pernah kedaluwarsa otomatis dan tetap bertahan sampai dihentikan atau dihapus manual.
+  - **Klik Langsung ke Peta & Hapus Marker**: mengetuk gelembung **Pin Peta** di obrolan (atau tombol **`Peta`** di toast HUD) langsung mengarahkan kamera peta ke lokasi tersebut dan menampilkan marker berwarna sesuai kategorinya. Ketuk marker di peta untuk menyalin koordinat, menekan **`Hapus Pin`** secara permanen, atau **`Hapus Semua`** bila marker lebih dari satu.
+- **Notifikasi Lengkap & Suara Berbeda (Peta Utama, DJI Fly, & Luar Aplikasi)**:
+  - **Suara Pembeda**: pesan chat/pin berbunyi *ding* singkat, **Misi `.kmz` masuk** berbunyi nada ganda khas (*chime*), dan **SOS Darurat** membunyikan **sirine alarm keras** disertai getar pola darurat (sirine SOS tetap tembus walau **Mode Fokus `🔕`** aktif).
   - Saat di layar utama peta **TW-Mapper**, pesan/misi/SOS masuk muncul di kartu toast pojok + angka badge merah pada tombol **Fitur**.
   - Saat membuka **DJI Fly**, pesan & misi muncul di kartu overlay + angka badge pada tombol **`TW`** (aktifkan **`🔕 Fokus`** untuk membisukan chat biasa saat terbang; **Misi Masuk** & **`🚨 SOS`** tetap tembus).
   - Saat berada di luar kedua aplikasi atau layar terkunci, **Mode Siaga TW-Link** tetap aktif di latar belakang (bisa dimatikan langsung dari notifikasi `Matikan`) dan sinyal **SOS** menembus mode Jangan Ganggu (*Bypass DND*).
-- **Sinyal Darurat (`SOS` Tahan-Isi)**: tekan dan **tahan tombol `SOS`** hingga bar merah terisi penuh (*loading bar* ~1,5 detik) agar tidak terpicu secara tidak sengaja. Saat aktif, layar masuk ke **Mode SOS Layar Penuh** yang terus menyiarkan alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali, lengkap dengan tombol besar **`HENTIKAN SOS`** bila keadaan sudah aman.
+- **Sinyal Darurat Berlokasi (`SOS` Tahan-Isi) & Tombol `Menuju Titik SOS`**: tekan dan **tahan tombol `SOS`** hingga bar merah terisi penuh (*loading bar* ~1,5 detik) agar tidak terpicu secara tidak sengaja. SOS **otomatis melampirkan koordinat GPS terbaru Anda** (serta memperbaruinya berkala tiap 15 detik bila Anda bergerak) dan menyiarkannya ke **semua** perangkat di sekitar tanpa terkecuali. Gelembung chat, kartu darurat merah (**`Menuju SOS`**), maupun tombol cepat persisten **`Menuju Titik SOS`** di pojok peta utama bisa langsung ditekan untuk melompat ke titik korban di peta, sementara layar pengirim dilengkapi tombol **`Lihat di Peta`** dan **`HENTIKAN SOS`**.
 - **Estafet Jarak Jauh & Simpan-Teruskan (Mesh Bluetooth)**: jika rekan tim berada di luar jangkauan langsung Anda (misalnya terhalang blok sawit), perangkat pilot lain di tengah otomatis meneruskan **SOS**, **Pin Peta**, dan **Chat Grup** secara berantai (*multi-hop*). Perangkat yang baru datang ke lokasi juga otomatis menerima SOS dan pesan grup penting terbaru yang sempat tertinggal.
 - **Obrolan Grup Terenkripsi (`🔒`)**: setiap grup armada baru otomatis terlindungi enkripsi kunci grup sehingga koordinat blok dan obrolan tim tidak bisa dibaca perangkat luar yang belum disetujui masuk.
 
 ---
 
-## 📡 Boost Wi-Fi / Posko (Opsional — untuk File KMZ Besar)
+## 📡 Posko Wi-Fi Direct (Opsional di Tab Kirim Misi — untuk File KMZ Besar)
 
-Untuk chat harian, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka menu Posko karena semuanya berjalan otomatis lewat Bluetooth. Gunakan tombol **`Boost Wi-Fi`** di kanan atas hanya ketika ingin mempercepat pengiriman file `.kmz` besar atau menghubungkan banyak remote di basecamp:
+Header utama TW-Link kini bersih tanpa tombol Posko agar fokus ke komunikasi Bluetooth yang otomatis. Untuk chat harian, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka Posko Wi-Fi. Gunakan tombol **`Wi-Fi Direct`** di dalam tab **`📤 Kirim Misi`** hanya ketika ingin memindahkan file `.kmz` besar dengan cepat tanpa router/hotspot:
 - **Pemilih Band (`Auto` / `5 GHz` / `2.4 GHz`)**:
   - Pilih **`5 GHz`** saat masih di darat / *briefing* untuk memindahkan file KMZ besar dengan cepat.
   - Saat **Mode Terbang (`🔕 Fokus`)** aktif, aplikasi otomatis menjaga koneksi agar tetap aman di **`2.4 GHz`** atau jalur **Bluetooth** supaya tidak mengganggu sinyal video drone.
@@ -65,18 +73,18 @@ Untuk chat harian, pin peta, status terbang, dan SOS, Anda **tidak perlu** membu
 3. Ketuk **`📤 Kirim Misi`** — langsung terkirim jika Online, atau masuk antrean otomatis jika sedang Offline.
 
 ### 3. 📥 Terima Misi (Tersedia di Paket Hobby & Pro)
-Seluruh misi `.kmz`, `.kml`, atau `.twm` yang diterima dari rekan maupun Laptop langsung tersimpan rapi. Ketuk **`Muat ke Peta`** untuk menampilkan rute di peta atau ikon **`🗑`** untuk menghapusnya.
+Seluruh misi `.kmz`, `.kml`, atau `.twm` yang diterima dari rekan maupun Web Transfer langsung tersimpan rapi. Ketuk **`Muat ke Peta`** untuk menampilkan rute di peta atau ikon **`🗑`** untuk menghapusnya.
 
 ---
 
-## 💻 Transfer Laptop (Web) & 🏔️ Upload DEM
+## 🌐 Web Transfer & 🏔️ Upload DEM (Full Screen + Live Files)
 
-Menu **Fitur → Transfer Laptop** kini terpisah agar TW-Link lebih ringkas. Baik **`💻 Transfer Laptop`** maupun **`Upload QR`** di menu **Follow Terrain** mendukung dua mode koneksi tanpa mengetik sandi (dilindungi token acak `?k=...` pada QR):
+Menu **Fitur → Web Transfer** dan **Upload DEM** di menu **Follow Terrain** tampil secara **Full Screen** dengan gaya tampilan yang seragam agar kode QR serta daftar file terbaca lega tanpa celah terpotong. Saat ada file misi (`.kmz` / `.kml`) maupun file DEM (`.tif`) yang masuk dari browser perangkat pengirim, aplikasi langsung membunyikan nada notif dan memunculkan banner hijau (**`✓ Misi Baru Diterima`** / **`✓ File DEM Baru Diterima`**) beserta daftar file langsung di kanan layar untuk segera **`Muat ke Peta`** atau **`Gunakan`**. Kedua fitur tetap mendukung dua mode koneksi tanpa mengetik sandi:
 
 | Kondisi Lapangan | Mode yang Dipilih | Cara Penggunaan |
 |---|---|---|
-| **Di basecamp / pakai Hotspot HP** | **`Wi-Fi / Hotspot Sama`** | Sambungkan Laptop dan Remote ke Wi-Fi / Hotspot HP yang sama, lalu buka alamat `?k=...` di browser Laptop atau scan QR. |
-| **Di tengah kebun tanpa router / kuota** | **`Wi-Fi Langsung Remote`** | Remote membuat Wi-Fi lokalnya sendiri tanpa router/internet. Hubungkan Laptop ke Wi-Fi lokal remote (atau scan QR), lalu buka `192.168.49.1` di browser Laptop. |
+| **Di basecamp / memakai Wi-Fi atau Hotspot sama** | **`Wi-Fi Sama`** | Hubungkan perangkat pengirim dan penerima ke jaringan Wi-Fi / Hotspot yang sama, lalu buka alamat web di browser atau scan QR. |
+| **Di tengah kebun tanpa router / kuota** | **`Wi-Fi Langsung`** | Perangkat penerima membuat Wi-Fi lokalnya sendiri tanpa router/internet. Hubungkan perangkat pengirim ke Wi-Fi lokal tersebut (atau scan QR), lalu buka alamat web di browser. |
 
 > [!NOTE]
 > *Catatan Dokumentasi: Gambar panduan antarmuka terbaru TW-Link & Upload DEM tanpa sandi sedang disiapkan untuk pembaruan berikutnya. Panduan lengkap juga dapat dibaca langsung di dalam aplikasi lewat tombol **`📖 SOP`**.*
