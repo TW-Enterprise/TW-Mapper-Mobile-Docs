@@ -1,22 +1,20 @@
 ---
-title: TW-Link (Obrolan Offline, Grup & Upload Laptop)
-description: Komunikasi tim lapangan tanpa kuota internet, kelola grup armada, antrean pesan offline otomatis, kirim/terima misi KMZ, serta tukar file Laptop & Upload DEM tanpa sandi.
+title: TW-Link (Obrolan & SOS Offline Bluetooth Mesh)
+description: Komunikasi tim lapangan tanpa kuota internet dan tanpa perlu Posko Wi-Fi melalui Bluetooth Mesh otomatis, lengkap dengan sinkronisasi status, undangan grup 1-ketuk, serta Posko Wi-Fi opsional untuk kirim misi besar.
 ---
 
-Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler, pilot tetap bisa berkoordinasi antar-remote **DJI RC 2 / Tablet / HP** serta memindahkan file misi atau DEM `.tif` dari **Laptop** tanpa perlu membuat Posko dan tanpa mengetik sandi.
+Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler — **bahkan saat Wi-Fi dimatikan total** — pilot tetap bisa berkoordinasi antar-remote **DJI RC 2 / Tablet / HP** lewat **Bluetooth Mesh otomatis**. Untuk transfer file `.kmz` / DEM dari Laptop, gunakan menu terpisah **Fitur → Transfer Laptop**.
 
-Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan tersimpan rapi lintas project.
+Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan tersinkron otomatis lintas perangkat saat kembali terhubung.
 
 ---
 
 ## Persiapan Awal (Cukup Sekali)
 
 1. Saat pertama membuka **Fitur → TW-Link**, isi **Nama Perangkat** Anda (misal: `RC2 Rwanda` atau `HP Tim 2`) agar rekan tim langsung mengenali unit Anda.
-2. Pastikan 3 tombol indikator di bar atas menyala hijau (`Wi-Fi`, `BT`, `Lokasi`):
-   - **Wi-Fi (ON)**: tidak perlu tersambung internet.
-   - **BT / Bluetooth (ON)**: perangkat sekitar otomatis muncul tanpa perlu menekan tombol Scan.
-   - **Lokasi (ON)**: syarat sistem Android untuk deteksi perangkat sekitar.
-   - Jika salah satu masih merah, ketuk tombol tersebut untuk membuka pop-up aktivasi 1-ketuk.
+2. Pastikan **`BT` (Bluetooth)** dan **`Lokasi`** menyala hijau agar deteksi dan pengiriman pesan berjalan 100% otomatis tanpa tombol Scan manual.
+3. **`Wi-Fi`** boleh **mati** untuk chat, status terbang, pin peta, dan SOS. Nyalakan hanya bila ingin memakai opsi **`Boost Wi-Fi` (Posko)** untuk memindahkan file KMZ berukuran besar.
+4. Izinkan notifikasi (**Mode Siaga TW-Link**) agar pesan dan SOS tetap masuk saat layar mati, di dalam **DJI Fly**, maupun di luar kedua aplikasi.
 
 ---
 
@@ -37,18 +35,24 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
   - **Centang 2 Hijau (`✓✓`)**: pesan sudah benar-benar masuk ke perangkat rekan.
   - **Centang 2 Biru (`✓✓`)**: pesan sudah dibuka dan dibaca oleh rekan.
 - **Balas Cepat (`+`) & Status Jujur**: ketuk tombol **`+`** di samping kolom ketik untuk mengirim misi, pin peta, atau balasan status cepat (**`● Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, **`🔋 Ganti Baterai`**) tanpa memenuhi layar chat. Setelah Inject ke DJI Fly, status otomatis menjadi **`Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
-- **Manajemen Grup**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta siapa yang boleh menambah/mengeluarkan anggota. Anggota dapat memilih **`🚪 Keluar`**, sedangkan Ketua bisa **`🗑 Hapus Grup`**.
+- **Manajemen Grup & Undangan 1-Ketuk / QR**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta mengirim undangan 1-ketuk langsung via Bluetooth (untuk **DJI RC 2** maupun HP) atau membagikan **QR & Kode Undangan** lewat ikon **`Undang`**. Rekan dapat menempel kode di tombol scan samping **`+ Grup`** untuk langsung bergabung.
+- **Indikator Kedekatan Sinyal Bluetooth**: menampilkan status kedekatan perangkat rekan (`Sangat Dekat`, `Dekat`, `Hangat`, `Jauh`) beserta bar sinyal langsung di daftar & header obrolan.
+- **Mode Hemat Baterai Otomatis**: ketika baterai turun di bawah **20%** (atau layar mati), pemindaian Bluetooth otomatis beralih ke mode hemat daya, kecuali saat darurat **SOS** aktif.
 - **Blokir & Buka Blokir**: orang asing yang mengganggu dapat diblokir (`🚫 Blokir`) dan dibuka kembali kapan saja lewat filter **`🚫 Diblokir`**.
-- **Notif Mengambang & Fokus Terbang (`🔔 Notif` / `🔕 Fokus`)**: saat membuka DJI Fly, pesan & misi baru muncul di kartu pojok + angka badge pada tombol **`TW`**. Aktifkan **`🔕 Fokus`** dari header atau kartu DJI Fly untuk membisukan chat biasa selama terbang — **Misi Masuk** dan **`🚨 SOS`** tetap menembus agar tidak ada info penting yang tertinggal.
+- **Bersihkan Isi Chat (`🗑` di kanan atas obrolan)**: mengetuk ikon sapu merah di kanan atas header chat menampilkan dua pilihan langsung — **`Perangkat Ini`** (bersih lokal saja) atau **`Untuk Semua`** (ikut membersihkan layar rekan/grup), **tanpa menghapus** kontak rekan maupun keanggotaan/enkripsi grup.
+- **Notifikasi Lengkap (Peta Utama, DJI Fly, & Luar Aplikasi)**:
+  - Saat di layar utama peta **TW-Mapper**, pesan/misi/SOS masuk muncul di kartu toast pojok + angka badge merah pada tombol **Fitur**.
+  - Saat membuka **DJI Fly**, pesan & misi muncul di kartu overlay + angka badge pada tombol **`TW`** (aktifkan **`🔕 Fokus`** untuk membisukan chat biasa saat terbang; **Misi Masuk** & **`🚨 SOS`** tetap tembus).
+  - Saat berada di luar kedua aplikasi atau layar terkunci, **Mode Siaga TW-Link** tetap aktif di latar belakang (bisa dimatikan langsung dari notifikasi `Matikan`) dan sinyal **SOS** menembus mode Jangan Ganggu (*Bypass DND*).
 - **Sinyal Darurat (`SOS` Tahan-Isi)**: tekan dan **tahan tombol `SOS`** hingga bar merah terisi penuh (*loading bar* ~1,5 detik) agar tidak terpicu secara tidak sengaja. Saat aktif, layar masuk ke **Mode SOS Layar Penuh** yang terus menyiarkan alarm darurat ke **semua** perangkat di sekitar tanpa terkecuali, lengkap dengan tombol besar **`HENTIKAN SOS`** bila keadaan sudah aman.
 - **Estafet Jarak Jauh & Simpan-Teruskan (Mesh Bluetooth)**: jika rekan tim berada di luar jangkauan langsung Anda (misalnya terhalang blok sawit), perangkat pilot lain di tengah otomatis meneruskan **SOS**, **Pin Peta**, dan **Chat Grup** secara berantai (*multi-hop*). Perangkat yang baru datang ke lokasi juga otomatis menerima SOS dan pesan grup penting terbaru yang sempat tertinggal.
 - **Obrolan Grup Terenkripsi (`🔒`)**: setiap grup armada baru otomatis terlindungi enkripsi kunci grup sehingga koordinat blok dan obrolan tim tidak bisa dibaca perangkat luar yang belum disetujui masuk.
 
 ---
 
-## 📡 Pengaturan Posko Lanjutan (Band Wi-Fi & Jembatan Antar-Posko)
+## 📡 Boost Wi-Fi / Posko (Opsional — untuk File KMZ Besar)
 
-Saat membuka menu **Buat Posko** (komunikasi Wi-Fi langsung antar-remote tanpa router):
+Untuk chat harian, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka menu Posko karena semuanya berjalan otomatis lewat Bluetooth. Gunakan tombol **`Boost Wi-Fi`** di kanan atas hanya ketika ingin mempercepat pengiriman file `.kmz` besar atau menghubungkan banyak remote di basecamp:
 - **Pemilih Band (`Auto` / `5 GHz` / `2.4 GHz`)**:
   - Pilih **`5 GHz`** saat masih di darat / *briefing* untuk memindahkan file KMZ besar dengan cepat.
   - Saat **Mode Terbang (`🔕 Fokus`)** aktif, aplikasi otomatis menjaga koneksi agar tetap aman di **`2.4 GHz`** atau jalur **Bluetooth** supaya tidak mengganggu sinyal video drone.
@@ -65,9 +69,9 @@ Seluruh misi `.kmz`, `.kml`, atau `.twm` yang diterima dari rekan maupun Laptop 
 
 ---
 
-## 💻 Sambung ke Laptop & 🏔️ Upload DEM
+## 💻 Transfer Laptop (Web) & 🏔️ Upload DEM
 
-Baik tombol **`💻 Laptop`** di header TW-Link maupun **`Upload QR`** di menu **Follow Terrain** mendukung dua mode koneksi tanpa mengetik sandi (dilindungi token acak `?k=...` pada QR):
+Menu **Fitur → Transfer Laptop** kini terpisah agar TW-Link lebih ringkas. Baik **`💻 Transfer Laptop`** maupun **`Upload QR`** di menu **Follow Terrain** mendukung dua mode koneksi tanpa mengetik sandi (dilindungi token acak `?k=...` pada QR):
 
 | Kondisi Lapangan | Mode yang Dipilih | Cara Penggunaan |
 |---|---|---|
