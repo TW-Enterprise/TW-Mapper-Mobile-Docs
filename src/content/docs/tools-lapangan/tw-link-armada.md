@@ -1,6 +1,6 @@
 ---
 title: TW-Link (Obrolan & SOS Offline Bluetooth Mesh)
-description: Komunikasi tim lapangan tanpa kuota internet dan tanpa perlu Posko Wi-Fi melalui Bluetooth Mesh otomatis, lengkap dengan SOS berlokasi GPS, Pin Peta klik-ke-peta, suara notifikasi, dan Wi-Fi Direct opsional untuk misi besar.
+description: Komunikasi tim lapangan tanpa kuota internet melalui Bluetooth Mesh otomatis, lengkap dengan SOS berlokasi GPS, Pin Peta klik-ke-peta, suara notifikasi, dan Wi-Fi Direct opsional untuk misi besar.
 ---
 
 Di tengah kebun sawit, hutan, atau area tambang yang tidak terjangkau sinyal seluler — **bahkan saat Wi-Fi dimatikan total** — pilot tetap bisa berkoordinasi antar-perangkat melalui **Bluetooth Mesh otomatis**. Untuk transfer file `.kmz` / DEM langsung lewat web browser dari perangkat lain, gunakan menu terpisah **Fitur → Web Transfer**.
@@ -58,14 +58,14 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 ---
 
-## 📡 Posko Wi-Fi Direct (Opsional di Tab Kirim Misi — untuk File KMZ Besar)
+## 📡 Wi-Fi Direct (Opsional di Tab Kirim Misi — untuk File KMZ Besar)
 
-Header utama TW-Link kini bersih tanpa tombol Posko agar fokus ke komunikasi Bluetooth yang otomatis. Untuk chat harian, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka Posko Wi-Fi. Gunakan tombol **`Wi-Fi Direct`** di dalam tab **`📤 Kirim Misi`** hanya ketika ingin memindahkan file `.kmz` besar dengan cepat tanpa router/hotspot:
+Untuk chat harian, grup, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka pengaturan Wi-Fi apa pun — semuanya berjalan **otomatis lewat Bluetooth**. Gunakan tombol **`Wi-Fi Direct`** di dalam tab **`📤 Kirim Misi`** hanya ketika ingin memindahkan file `.kmz` berukuran besar (`> 320 KB`) dengan cepat tanpa router/hotspot (saat file besar masuk antrean offline, tombol pintas **`Wi-Fi Direct`** juga muncul otomatis di notifikasi layar):
+- **Buka / Gabung Jaringan**: satu perangkat menekan **`Buka Jaringan`**, perangkat rekan menekan **`Pindai`** lalu **`Gabung`** (atau **`Kunci/SSID`** untuk gabung manual).
 - **Pemilih Band (`Auto` / `5 GHz` / `2.4 GHz`)**:
   - Pilih **`5 GHz`** saat masih di darat / *briefing* untuk memindahkan file KMZ besar dengan cepat.
   - Saat **Mode Terbang (`🔕 Fokus`)** aktif, aplikasi otomatis menjaga koneksi agar tetap aman di **`2.4 GHz`** atau jalur **Bluetooth** supaya tidak mengganggu sinyal video drone.
-- **Jalur Prioritas SOS & Chat**: saat mengirim file misi KMZ berukuran besar lewat Posko Wi-Fi, pesan **SOS**, lokasi pilot, dan chat tetap didahulukan agar tidak pernah macet.
-- **Jembatani Posko (`Jembatani`)**: jika ada dua Posko berbeda di lapangan, anggota yang menjangkau keduanya dapat menekan **`Jembatani`** (setelah disetujui Ketua Posko) agar informasi penting dan SOS tersambung antar kedua tim.
+- **Jalur Prioritas SOS & Chat**: saat mengirim file misi KMZ berukuran besar lewat Wi-Fi Direct, pesan **SOS**, lokasi pilot, dan chat pribadi tetap didahulukan dan terjaga privasinya.
 
 ### 2. 📤 Kirim Misi (Khusus Pro / Enterprise)
 1. Centang 1 atau beberapa file `.kmz` (ketuk **`+ Misi Aktif`** untuk menambahkan misi peta saat ini, atau ikon **`🗑`** untuk menghapus file yang tidak diperlukan).
