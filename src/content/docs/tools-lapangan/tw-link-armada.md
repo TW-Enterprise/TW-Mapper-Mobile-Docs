@@ -21,7 +21,7 @@ Seluruh obrolan, grup, dan kontak **Rekan** yang sudah disimpan tetap tampil dan
 
 ## 3 Tab Utama TW-Link
 
-### 1. 💬 Obrolan (Khusus Pro / Enterprise)
+### 1. 💬 Obrolan (Terbuka Semua Lisensi — Chat, Grup, Pin Peta, SOS, & Voice Note)
 Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 - **`GRUP SAYA`**: grup yang sudah Anda buat atau ikuti.
 - **`GRUP SEKITAR`**: grup aktif di sekitar yang bisa Anda minta gabung.
