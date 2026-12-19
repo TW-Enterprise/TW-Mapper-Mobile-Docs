@@ -30,11 +30,13 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 **Fitur penting di dalam Obrolan:**
 - **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
-- **Status Centang Merah vs Hijau & Prioritas Antrean Otomatis**:
-  - **Centang Merah (`✓ Antre` / `✓ Gagal`)**: pesan **belum keluar / gagal terkirim** (misal rekan sedang Offline atau slot Bluetooth penuh). Begitu koneksi Bluetooth atau Wi-Fi pulih, seluruh pesan pending, gagal, maupun **1 centang hijau** yang belum mendapat tanda terima balik otomatis dikirim ulang terlebih dahulu dengan urutan prioritas ketat (**SOS → Pin Peta → Chat lama/FIFO → File Misi**) sebelum pesan baru menyela. Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
-  - **Centang 1 Hijau (`✓`)**: pesan sudah keluar dari perangkat Anda lewat jalur Wi-Fi atau Bluetooth, menunggu konfirmasi balik dari perangkat rekan.
-  - **Centang 2 Hijau (`✓✓`)**: pesan sudah benar-benar masuk ke perangkat rekan.
-  - **Centang 2 Biru (`✓✓`)**: pesan sudah dibuka dan dibaca oleh rekan.
+- **Status Pesan Teks Jelas & Prioritas Antrean Otomatis**:
+  - **`Mengirim...`** (kuning): pesan sedang dikirim lewat Bluetooth atau Wi-Fi.
+  - **`Menunggu`** (oranye): rekan sedang di luar jangkauan / offline. Pesan tersimpan aman dan otomatis dikirim begitu koneksi pulih dengan urutan prioritas (**SOS → Pin Peta → Chat lama → File Misi**). Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
+  - **`Gagal`** (merah): pengiriman gagal/terputus. Ketuk **`↻ Ulang`** untuk mencoba kirim lagi.
+  - **`Terkirim`** (hijau): pesan sudah keluar dari perangkat Anda, menunggu konfirmasi balik dari perangkat rekan.
+  - **`Sampai`** (hijau): pesan (atau file misi) sudah benar-benar masuk ke perangkat rekan.
+  - **`Dibaca`** (biru): pesan sudah dibuka dan dibaca oleh rekan.
 - **Balas Cepat (`+`) & Status Jujur**: ketuk tombol **`+`** di samping kolom ketik untuk mengirim misi, pin peta, atau balasan status cepat (**`● Siap`**, **`🚁 Terbang`**, **`🛬 Landing`**, **`🔋 Ganti Baterai`**) tanpa memenuhi layar chat. Setelah Inject ke DJI Fly, status otomatis menjadi **`Misi Terpasang`** (tidak otomatis berubah ke *Terbang* sebelum Anda benar-benar lepas landas).
 - **Manajemen Grup & Undang / Tambah Anggota 1-Ketuk Bluetooth**: pembuat grup otomatis menjadi **`👑 Ketua`**, bisa menunjuk **`🛡️ Moderator`**, menyetujui/menolak permintaan gabung (`✓ Terima` / `✕ Tolak`), mengatur akses (**Publik**, **Konfirmasi**, **Undangan**), serta mengundang atau menambahkan rekan langsung via **Bluetooth Mesh** lewat ikon **`Undang / Tambah Anggota`** atau tombol **`+ Undang & Tambah Anggota`** tanpa perlu memindai QR atau kode manual.
 - **Klik Notifikasi Langsung Buka Chat**: menekan tombol **`Buka`** pada kartu notif pesan/pin di peta langsung membuka tab obrolan pada percakapan terkait (bukan sekadar chat paling atas).
