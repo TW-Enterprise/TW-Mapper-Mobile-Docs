@@ -65,6 +65,16 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 ---
 
+## ⏻ Switch Utama ON / OFF TW-Link (Hemat Baterai)
+
+Jika Anda sedang **terbang sendiri tanpa tim** atau ingin memaksimalkan daya baterai remote/HP, Anda dapat mematikan TW-Link sepenuhnya melalui **switch geser `ON / OFF`** tepat di samping judul **`TW-Link`** (atau dari panel **`PESAN TERBARU`** pada bilah bawah DJI Fly saat TW-Link sedang aktif):
+
+- **Saat `OFF`**: Bluetooth siaga, Wi-Fi Direct/LAN, WakeLock (HP/TAB), dan **Mode Siaga `:helper`** berhenti total — status ini tetap bertahan walau aplikasi di-`TUTUP` atau remote di-restart.
+- **Tampilan Jelas**: jendela TW-Link meredup dengan kartu **`TW-Link Dimatikan`** dan tombol **`Nyalakan TW-Link`**, sementara bilah navigasi bawah DJI Fly **kembali bersih seperti semula** (`TOOLS` + `FLY NAV` hijau, dan panel 1 baris rapat tanpa bagian `PESAN TERBARU`).
+- **Data Tetap Aman**: riwayat chat, grup, kunci grup, serta fitur pemetaan dan suntik KMZ manual tetap utuh dan normal.
+
+---
+
 ## 📡 Wi-Fi Direct (Opsional di Tab Kirim Misi — untuk File KMZ Besar)
 
 Untuk chat harian, grup, pin peta, status terbang, dan SOS, Anda **tidak perlu** membuka pengaturan Wi-Fi apa pun — semuanya berjalan **otomatis lewat Bluetooth**. Gunakan tombol **`Wi-Fi Direct`** di dalam tab **`📤 Kirim Misi`** hanya ketika ingin memindahkan file `.kmz` berukuran besar (`> 320 KB`) dengan cepat tanpa router/hotspot (saat file besar masuk antrean offline, tombol pintas **`Wi-Fi Direct`** juga muncul otomatis di notifikasi layar):
