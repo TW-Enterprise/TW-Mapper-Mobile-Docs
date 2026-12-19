@@ -30,6 +30,11 @@ Tampilan daftar di kiri terbagi menjadi 4 kelompok yang rapi:
 
 **Fitur penting di dalam Obrolan:**
 - **Pesan terbaru selalu di atas**: setiap chat, misi masuk, atau permintaan gabung otomatis menaikkan obrolan tersebut ke baris paling atas dengan sorotan terang agar tidak pernah terlewat.
+- **Voice Note (Ketuk Tahan → Pratinjau → Kirim)**:
+  - Saat kolom ketik kosong, **tekan dan tahan tombol `Mic`** untuk merekam (batas otomatis **`15 detik`** saat hanya tersedia **Bluetooth**, atau **`30 detik`** saat **Wi-Fi** tersedia).
+  - Geser jari ke kiri saat menahan untuk langsung batal. Setelah melepas jari (atau mencapai batas waktu), rekaman masuk ke mode **Pratinjau** (`Putar` / `Hapus` / `Kirim`) sehingga tidak ada rekaman salah pencet yang langsung terkirim.
+  - **Khusus Remote Layar (DJI RC 2 / RC Pro / RC Pro 2)**: wajib memasang **mic eksternal** (USB-C / Bluetooth / headset) untuk merekam suara. Tanpa mic eksternal, Anda tetap bisa menerima dan memutar voice note masuk.
+  - **Penyimpanan Hemat Otomatis 7 Hari**: seluruh pesan teks, pin peta, dan riwayat misi tetap aman; hanya **file audio voice note** berumur lebih dari **7 hari** yang dihapus otomatis dari perangkat (gelembung chat tetap tampil dengan tanda **`Pesan suara dihapus otomatis (7 hari)`** beserta durasi aslinya).
 - **Status Pesan Teks Jelas & Prioritas Antrean Otomatis**:
   - **`Mengirim...`** (kuning): pesan sedang dikirim lewat Bluetooth atau Wi-Fi.
   - **`Menunggu`** (oranye): rekan sedang di luar jangkauan / offline. Pesan tersimpan aman dan otomatis dikirim begitu koneksi pulih dengan urutan prioritas (**SOS → Pin Peta → Chat lama → File Misi**). Jika ada antrean sisa dari kemarin, ketuk **`Hapus Lama`** agar tidak nyasar terkirim.
